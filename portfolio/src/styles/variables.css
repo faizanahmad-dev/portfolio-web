@@ -1,0 +1,166 @@
+/* CSS Custom Properties for consistent theming and easy maintenance */
+
+:root {
+  /* Futuristic Neon Palette */
+  --matte-black: #0d0d0d;
+  --charcoal: #141414;
+  --carbon: #1f1f1f;
+  --carbon-500: #262626;
+  --electric-lime: #c8ff00;
+  --electric-lime-soft: #d4ff4f;
+  --electric-lime-dim: #b4f800;
+  --steel-silver: #eaeaea;
+  --slate-grey: #8c8c8c;
+  --graphite-300: #3a3a3a;
+  --graphite-500: #2a2a2a;
+
+  /* Primary Color Palette aligned with new aesthetic */
+  --primary-50: rgba(200, 255, 0, 0.08);
+  --primary-100: rgba(200, 255, 0, 0.16);
+  --primary-500: var(--electric-lime);
+  --primary-600: var(--electric-lime-dim);
+  --primary-700: #9cd800;
+
+  /* Secondary and accent hues for complementary detailing */
+  --secondary-50: rgba(140, 140, 140, 0.16);
+  --secondary-500: #6ef7d5;
+  --secondary-600: #3ee4bf;
+  --accent-500: #6ef7d5;
+
+  /* Gray scale repurposed for dark UI */
+  --gray-50: var(--steel-silver);
+  --gray-100: rgba(234, 234, 234, 0.75);
+  --gray-200: rgba(234, 234, 234, 0.4);
+  --gray-300: rgba(234, 234, 234, 0.24);
+  --gray-400: rgba(234, 234, 234, 0.18);
+  --gray-500: var(--slate-grey);
+  --gray-600: rgba(140, 140, 140, 0.65);
+  --gray-700: rgba(20, 20, 20, 0.7);
+  --gray-800: var(--charcoal);
+  --gray-900: var(--matte-black);
+
+  /* Base theme tokens (dark is the new default) */
+  --bg-primary: var(--matte-black);
+  --bg-secondary: var(--charcoal);
+  --bg-card: rgba(20, 20, 20, 0.88);
+  --text-primary: var(--steel-silver);
+  --text-secondary: var(--slate-grey);
+  --text-muted: rgba(140, 140, 140, 0.6);
+  --border-color: rgba(200, 255, 0, 0.2);
+  --border-soft: rgba(255, 255, 255, 0.05);
+  --primary-color: var(--primary-500);
+  --primary-dark: var(--primary-600);
+  --secondary-color: var(--secondary-500);
+  --accent-color: var(--accent-500);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.6);
+  --shadow-xl: 0 30px 70px rgba(0, 0, 0, 0.65);
+  --glow: 0 0 18px rgba(200, 255, 0, 0.3);
+  --glow-strong: 0 0 32px rgba(200, 255, 0, 0.55);
+  --transition: all 0.35s ease;
+}
+
+/* Light theme remains available for accessibility */
+[data-theme="light"] {
+  --bg-primary: #f5f7f2;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --text-primary: #0b0b0b;
+  --text-secondary: #3c3c3c;
+  --text-muted: #6d6d6d;
+  --border-color: rgba(12, 12, 12, 0.12);
+  --border-soft: rgba(12, 12, 12, 0.05);
+  --primary-color: var(--primary-500);
+  --primary-dark: var(--primary-600);
+  --secondary-color: var(--secondary-500);
+  --accent-color: var(--accent-500);
+  --shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 16px 45px rgba(15, 23, 42, 0.12);
+  --shadow-xl: 0 28px 70px rgba(15, 23, 42, 0.16);
+  --glow: 0 0 18px rgba(200, 255, 0, 0.2);
+  --glow-strong: 0 0 32px rgba(200, 255, 0, 0.4);
+  --transition: all 0.35s ease;
+}
+
+/* Dark theme reinforcement (matches default tokens) */
+[data-theme="dark"] {
+  --bg-primary: var(--matte-black);
+  --bg-secondary: var(--charcoal);
+  --bg-card: rgba(20, 20, 20, 0.88);
+  --text-primary: var(--steel-silver);
+  --text-secondary: var(--slate-grey);
+  --text-muted: rgba(140, 140, 140, 0.6);
+  --border-color: rgba(200, 255, 0, 0.2);
+  --border-soft: rgba(255, 255, 255, 0.05);
+  --primary-color: var(--primary-500);
+  --primary-dark: var(--primary-600);
+  --secondary-color: var(--secondary-500);
+  --accent-color: var(--accent-500);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.6);
+  --shadow-xl: 0 30px 70px rgba(0, 0, 0, 0.65);
+  --glow: 0 0 18px rgba(200, 255, 0, 0.3);
+  --glow-strong: 0 0 32px rgba(200, 255, 0, 0.55);
+  --transition: all 0.35s ease;
+}
+
+/* Typography Scale */
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  
+  /* Font sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+  
+  /* Font weights */
+  --font-light: 300;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+}
+
+/* Spacing Scale */
+:root {
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+}
+
+/* Border Radius */
+:root {
+  --radius-sm: 0.125rem;
+  --radius: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+  --radius-full: 9999px;
+}
+
+/* Gradient Definitions */
+:root {
+  --gradient-primary: linear-gradient(135deg, var(--primary-500), var(--secondary-500));
+  --gradient-secondary: linear-gradient(135deg, var(--accent-500), var(--primary-500));
+  --gradient-dark: linear-gradient(135deg, var(--gray-800), var(--gray-900));
+}

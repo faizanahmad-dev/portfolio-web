@@ -1,0 +1,136 @@
+.services {
+  position: relative;
+  padding: var(--space-20) 0;
+}
+
+.services::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 10% 0%, rgba(200, 255, 0, 0.08), transparent 60%);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.services-header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto var(--space-14);
+  position: relative;
+  z-index: 1;
+}
+
+.section-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: var(--text-xs);
+  color: var(--primary-500);
+  margin-bottom: var(--space-4);
+}
+
+.services .section-title {
+  margin-bottom: var(--space-4);
+}
+
+.services .section-subtitle {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin: 0;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-6);
+  position: relative;
+  z-index: 1;
+}
+
+.service-card {
+  position: relative;
+  padding: var(--space-6);
+  border-radius: var(--radius-3xl);
+  background: rgba(16, 16, 16, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  overflow: hidden;
+}
+
+.service-glow {
+  position: absolute;
+  inset: 35% -60% -40% auto;
+  background: radial-gradient(circle, rgba(200, 255, 0, 0.35) 0%, transparent 70%);
+  opacity: 0.4;
+  filter: blur(50px);
+}
+
+.service-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.service-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary-500);
+  box-shadow: var(--glow);
+}
+
+.service-card h3 {
+  margin: 0;
+}
+
+.service-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.service-card ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.service-card li {
+  position: relative;
+  padding-left: var(--space-4);
+  color: var(--text-primary);
+}
+
+.service-card li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.65rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(200, 255, 0, 0.6);
+}
+
+.service-cta {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    padding: var(--space-5);
+  }
+}
